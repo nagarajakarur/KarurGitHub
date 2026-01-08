@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 Ingest part1456
 =======
 Ingest part123
