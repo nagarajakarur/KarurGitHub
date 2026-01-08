@@ -1,4 +1,1 @@
-<<<<<<< HEAD
-Ingest part1456
-Ingest part123
->>>>>>> bugfix1
+test
